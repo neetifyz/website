@@ -2,7 +2,6 @@
 layout: ../layouts/Layout.astro
 title: SPONSOR
 ---
-# SPONSOR
 Sponsor a 501(c)(3) non-profit striving for free STEM education all across Montgomery and Frederick counties.
 
 <div class="card">
@@ -16,6 +15,19 @@ Sponsor a 501(c)(3) non-profit striving for free STEM education all across Montg
 </div>
 
 <div class="card">
+    <span><a href="https://www.lowes.com/" rel="noopener noreferrer" target="_blank"><img src="/loweslogo.png" style="background-color: white; display: block; margin: 0 auto; padding: 30px; border-radius: 10px;" width="90%"></a></span>
+    <span>Sponsored by <a href="https:/www.lowes.com/" rel="noopener noreferrer" target="_blank">Lowe's</a>, a home improvement company.</span>
+</div>
+
+<div class="card">
+    <span><a href="https://www.argosyfnd.org/" rel="noopener noreferrer" target="_blank"><img src="/loweslogo.png" style="background-color: white; display: block; margin: 0 auto; padding: 30px; border-radius: 10px;" width="90%"></a></span>
+    <span>Sponsored by <a href="https://www.argosyfnd.org/" rel="noopener noreferrer" target="_blank">Argosy Foundation</a>, a charity dedicated to developing a society of empowered and inspired individuals.</span>
+</div>
+
+
+<div class="card">
     <span><iframe src="https://hcb.hackclub.com/donations/start/shadowcrystal-engineering" width="100%"></iframe></span>
     <span>Fiscially sponsored by <a href="https://hackclub.com/" rel="noopener noreferrer" target="_blank">Hack Club (HCB)</a>, a hackathon provider.</span>
 </div>
+
+
