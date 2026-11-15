@@ -20,7 +20,7 @@ Sponsor a 501(c)(3) non-profit striving for free STEM education all across Montg
 </div>
 
 <div class="card">
-    <span><a href="https://www.argosyfnd.org/" rel="noopener noreferrer" target="_blank"><img src="/loweslogo.png" style="background-color: white; display: block; margin: 0 auto; padding: 30px; border-radius: 10px;" width="90%"></a></span>
+    <span><a href="https://www.argosyfnd.org/" rel="noopener noreferrer" target="_blank"><img src="/argosylogo.png" style="background-color: white; display: block; margin: 0 auto; padding: 30px; border-radius: 10px;" width="90%"></a></span>
     <span>Sponsored by <a href="https://www.argosyfnd.org/" rel="noopener noreferrer" target="_blank">Argosy Foundation</a>, a charity dedicated to developing a society of empowered and inspired individuals.</span>
 </div>
 
