@@ -16,7 +16,7 @@ Sponsor a 501(c)(3) non-profit striving for free STEM education all across Montg
 
 <div class="card">
     <span><a href="https://www.lowes.com/" rel="noopener noreferrer" target="_blank"><img src="/loweslogo.png" style="background-color: white; display: block; margin: 0 auto; padding: 30px; border-radius: 10px;" width="90%"></a></span>
-    <span>Sponsored by <a href="https:/www.lowes.com/" rel="noopener noreferrer" target="_blank">Lowe's</a>, a home improvement company.</span>
+    <span>Sponsored by <a href="https://www.lowes.com/" rel="noopener noreferrer" target="_blank">Lowe's</a>, a home improvement company.</span>
 </div>
 
 <div class="card">
